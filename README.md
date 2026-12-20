@@ -4,7 +4,7 @@ A Russian-language study site built with React 19 and Vite 8. Explore a student 
 
 ![StudyHub on desktop](docs/studyhub-1280.png)
 
-[Mobile screenshot](docs/studyhub-390.png) · [Deployment history](https://github.com/smeyrambekkyzy-crypto/devops-1/actions/workflows/deploy.yml)
+[Live demo](https://smeyrambekkyzy-crypto.github.io/devops-1/) · [Mobile screenshot](docs/studyhub-390.png) · [Deployment history](https://github.com/smeyrambekkyzy-crypto/devops-1/actions/workflows/deploy.yml)
 
 ## Run locally
 
