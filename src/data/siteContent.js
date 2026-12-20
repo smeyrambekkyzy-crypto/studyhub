@@ -51,5 +51,5 @@ export const portfolio = [
 
 export const footer = {
   text: 'Студенческий проект — простой и понятный сайт для обучения.',
-  links: ['Instagram', 'Telegram', 'GitHub'],
+  links: ['GitHub'],
 }

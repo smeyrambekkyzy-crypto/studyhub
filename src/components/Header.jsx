@@ -2,14 +2,14 @@ import { site } from '../data/siteContent'
 
 export default function Header() {
   return (
-    <header className="hero">
+    <header id="home" className="hero">
       <div className="hero__brand-block">
         <div className="brand-box">{site.brand}</div>
       </div>
 
       <nav className="top-nav" aria-label="Основная навигация">
-        {site.nav.map((item) => (
-          <a key={item} href="#" className="top-nav__link">
+        {site.nav.map((item, index) => (
+          <a key={item} href={["#home", "#about", "#services", "#portfolio", "#contacts"][index]} className="top-nav__link">
             {item}
           </a>
         ))}
@@ -20,8 +20,8 @@ export default function Header() {
         <h1>{site.hero.title}</h1>
         <p className="hero__text">{site.hero.text}</p>
         <div className="hero__actions">
-          <button type="button" className="primary-btn">Подробнее</button>
-          <button type="button" className="secondary-btn">Связаться</button>
+          <a href="#about" className="primary-btn">Подробнее</a>
+          <a href="#contacts" className="secondary-btn">Связаться</a>
         </div>
       </div>
     </header>

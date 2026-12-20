@@ -284,3 +284,5 @@ body {
     gap: 8px;
   }
 }
+
+.hero__actions a { text-decoration: none; }
